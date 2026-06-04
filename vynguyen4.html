@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ngày hội CNTT 2026</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            margin:0;
+        }
+        menu{
+            list - style: none;
+            padding  : 0
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        header{
+            background: rgb(191, 191, 221);
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        asdie{
+            background: rgb(176, 225, 241);
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a{
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        .container{
+            display: flex;
+        }
+
+        aside{
+            width: 250px;
+            background: #f0f0f0;
+            padding: 10px;
+        }
+
+        section{
+            flex: 1;
+            padding: 10px;
+        }
+
+        .card{
+            border: 1px solid black;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        button{
+            background: rgb(204, 204, 241);
+            color: white;
+            border: none;
+            padding: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover{
+            background: rgb(241, 208, 208);
+        }
+
+        footer{
+            background: rgb(224, 224, 255);
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        menu{
+            list-style: none;
+            padding:0;
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+        }
+        .menu-ngang{
+    background: #d9ecff;
+    padding: 10px;
+    text-align: center;
+}
+menu{
+    background: #96b9e9;
+    padding: 150px;
+    text-align: center;
+    border: 2px solid #cbdaf8;
+}
+    menu{
+    display: inline-block;
+    background: #bacce9;
+    color: white;
+    padding: 10px 90px;
+    margin: 0 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+menu{
+    text-decoration: none;
+    margin: 0 15px;
+    color: black;
+    font-weight: bold;
+}
+
+.menu-ngang a:hover{
+    color: rgb(157, 157, 238);
+}
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>NGÀY HỘI TRƯỜNG ĐẠI HỌC PHÚ YÊN</h1>
+</header>
+<nav class="menu">
+    <a href="#">Giới thiệu</a>
+    <a href="#">Lịch trình</a>
+    <a href="#">Diễn giả</a>
+    <a href="#">Cuộc thi</a>
+    <a href="#">Liên hệ</a>
+</nav>
+<div class="info-box">
+    <h3>MHSSV</h3>
+    <p>Nhập ...</p>
+
+    <h3>Họ tên</h3>
+    <p>Nhập ...</p>
+</div>
+<div class="container">
+    <section>
+
+        <h2>Các hoạt động</h2>
+
+        <div class="card">
+            <h3>THAM GIA CÁC HOẠT ĐỘNG VÀ HOẠT ĐỘNG(NGOẠI KHÓA)</h3>
+            <p>Điểm thưởng: 50</p>
+
+            <button onclick="hienThi('Hackathon',50)">
+                Chi tiết
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>THAM GIA NGHIÊN CỨU SÁNG TẠO</h3>
+            <p>Điểm thưởng: 30</p>
+
+            <button onclick="hienThi('AI Challenge',30)">
+                Chi tiết
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>THAM GIA TRAI NGHIEM</h3>
+            <p>Điểm thưởng: 20</p>
+
+            <button onclick="hienThi('Robotics',20)">
+                Chi tiết
+            </button>
+        </div>
+
+        <h2>Hoạt động đã chọn</h2>
+        <p id="hoatdong">Chưa chọn</p>
+
+        <h2>Tổng điểm thưởng</h2>
+        <p id="diem">0</p>
+
+    </section>
+</div>
+<footer>
+    © truong đai hoc phu yen 2026
+</footer>
+
+<script>
+function hienThi(ten, diem){
+    document.getElementById("chon").innerHTML = ten;
+    document.getElementById("hoatdong").innerHTML = ten;
+    document.getElementById("diem").innerHTML = diem;
+}
+</script>
+
+</body>
+</html>
